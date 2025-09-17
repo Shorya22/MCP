@@ -1,0 +1,7 @@
+{
+    "data_preprocessing": {
+        "command": "uv",
+        "args": ["data_preprocessing_server.py"],
+        "transport": "stdio"
+    }
+    }

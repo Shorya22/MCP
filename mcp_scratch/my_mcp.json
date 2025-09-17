@@ -1,0 +1,13 @@
+{"mcpserver":{
+    "math": {
+        "command": "python",
+        "args": ["mathserver.py"],
+        "transport": "stdio"
+    },
+    "weather": {
+        "command": "python",
+        "args": ["weather.py"],
+        "transport": "stdio"
+    }
+}
+}
